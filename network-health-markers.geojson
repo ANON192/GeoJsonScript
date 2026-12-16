@@ -4,37 +4,37 @@
   "features": [
     {
       "type": "Feature",
-      "properties": { "name": "Toronto West", "marker-color": "#000000", "marker-size": 40 },
+      "properties": { "name": "Toronto West", "marker-color": "#000000", "marker-size": 25 },
       "geometry": { "type": "Point", "coordinates": [-79.50, 43.67] }
     },
     {
       "type": "Feature",
-      "properties": { "name": "Toronto Core", "marker-color": "#000000", "marker-size": 40 },
+      "properties": { "name": "Toronto Core", "marker-color": "#000000", "marker-size": 25 },
       "geometry": { "type": "Point", "coordinates": [-79.38, 43.65] }
     },
     {
       "type": "Feature",
-      "properties": { "name": "Toronto East", "marker-color": "#000000", "marker-size": 40 },
+      "properties": { "name": "Toronto East", "marker-color": "#000000", "marker-size": 25 },
       "geometry": { "type": "Point", "coordinates": [-79.27, 43.69] }
     },
     {
       "type": "Feature",
-      "properties": { "name": "Ottawa", "marker-color": "#000000", "marker-size": 40 },
+      "properties": { "name": "Ottawa", "marker-color": "#000000", "marker-size": 25 },
       "geometry": { "type": "Point", "coordinates": [-75.6972, 45.4215] }
     },
     {
       "type": "Feature",
-      "properties": { "name": "Montreal West", "marker-color": "#000000", "marker-size": 40 },
+      "properties": { "name": "Montreal West", "marker-color": "#000000", "marker-size": 25 },
       "geometry": { "type": "Point", "coordinates": [-73.70, 45.50] }
     },
     {
       "type": "Feature",
-      "properties": { "name": "Montreal", "marker-color": "#000000", "marker-size": 40 },
+      "properties": { "name": "Montreal", "marker-color": "#000000", "marker-size": 25 },
       "geometry": { "type": "Point", "coordinates": [-73.5673, 45.5019] }
     },
     {
       "type": "Feature",
-      "properties": { "name": "Quebec City", "marker-color": "#000000", "marker-size": 40 },
+      "properties": { "name": "Quebec City", "marker-color": "#000000", "marker-size": 25 },
       "geometry": { "type": "Point", "coordinates": [-71.208, 46.8139] }
     }
   ]
