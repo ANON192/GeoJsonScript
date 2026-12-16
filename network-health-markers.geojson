@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "name": "Approximate network health locations",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Toronto West", "marker-color": "#4CAF50", "marker-size": 10 },
+      "geometry": { "type": "Point", "coordinates": [-79.50, 43.67] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Toronto Core", "marker-color": "#2E7D32", "marker-size": 10 },
+      "geometry": { "type": "Point", "coordinates": [-79.38, 43.65] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Toronto East", "marker-color": "#FF9800", "marker-size": 10 },
+      "geometry": { "type": "Point", "coordinates": [-79.27, 43.69] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Ottawa", "marker-color": "#2E8B57", "marker-size": 10 },
+      "geometry": { "type": "Point", "coordinates": [-75.6972, 45.4215] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Montreal West", "marker-color": "#EF6C00", "marker-size": 10 },
+      "geometry": { "type": "Point", "coordinates": [-73.70, 45.50] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Montreal", "marker-color": "#C62828", "marker-size": 10 },
+      "geometry": { "type": "Point", "coordinates": [-73.5673, 45.5019] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Quebec City", "marker-color": "#F04458", "marker-size": 10 },
+      "geometry": { "type": "Point", "coordinates": [-71.208, 46.8139] }
+    }
+  ]
+}
