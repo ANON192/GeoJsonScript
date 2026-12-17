@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "gta-042-040",
+        "node_id": "probe-px-01",
+        "region": "Greater Toronto Area",
+        "radius_m": 1500,
+        "last_updated": "2026-12-17T19:45:00Z",
+        "is_active": false,
+        "health": "GOOD",
+        "rat": "5G_SA",
+        "slice_sst": 1,
+        "rsrp_dbm": -65,
+        "sinr_db": 22.4,
+        "dl_mbps": 485.2,
+        "ul_mbps": 68.7,
+        "latency_ms": 14.3,
+        "jitter_ms": 2.1,
+        "packet_loss_pct": 0.02,
+        "sample_count": 124
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3832,
+          43.6532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "gta-042-041",
+        "node_id": "probe-px-01",
+        "region": "Greater Toronto Area",
+        "radius_m": 1500,
+        "last_updated": "2026-12-17T20:25:00Z",
+        "is_active": true,
+        "health": "GOOD",
+        "rat": "5G_SA",
+        "slice_sst": 1,
+        "rsrp_dbm": -71,
+        "sinr_db": 19.8,
+        "dl_mbps": 412.6,
+        "ul_mbps": 54.1,
+        "latency_ms": 16.8,
+        "jitter_ms": 2.6,
+        "packet_loss_pct": 0.04,
+        "sample_count": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.368,
+          43.6545
+        ]
+      }
+    }
+  ]
+}
