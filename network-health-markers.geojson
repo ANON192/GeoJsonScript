@@ -24,6 +24,11 @@
     },
     {
       "type": "Feature",
+      "properties": { "name": "Ottawa (Previous Node Position)", "marker-color": "#6B7280", "marker-size": 25 },
+      "geometry": { "type": "Point", "coordinates": [-75.76, 45.39] }
+    },
+    {
+      "type": "Feature",
       "properties": { "name": "Montreal West", "marker-color": "#000000", "marker-size": 25 },
       "geometry": { "type": "Point", "coordinates": [-73.70, 45.50] }
     },
