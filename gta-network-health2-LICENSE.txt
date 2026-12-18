@@ -1,0 +1,17 @@
+The database in gta-network-health2.geojson is available under the Open
+Database License (ODbL) v1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
+
+It contains data from OpenStreetMap contributors:
+https://www.openstreetmap.org/copyright
+
+The GTA water outlines are derived from OpenStreetMap lake relations
+1206310, 9984807 and 6518392, as provided in:
+https://github.com/noumanmkhan/layers.city/blob/592f3928f0a1135f689d9af3204e272f8e2ef2a7/cities/toronto/raw/gta_lakes.geojson
+
+Other lake outlines are from Natural Earth:
+https://www.naturalearthdata.com/about/terms-of-use/
+
+The network coverage and telemetry values are synthetic, not measurements.
+This notice applies to gta-network-health2.geojson, not the other files in
+this repository.
